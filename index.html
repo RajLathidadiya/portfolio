@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio | Creative Developer</title>
+    <meta name="description"
+        content="Personal portfolio website showcasing my projects, skills, and experience as a creative developer." />
+    <link rel="stylesheet" href="style.css" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+
+    <!-- ===== LOADER ===== -->
+    <div class="loader" id="loader">
+        <div class="loader-inner">
+            <div class="loader-circle"></div>
+            <span class="loader-text">Loading...</span>
+        </div>
+    </div>
+
+    <!-- ===== CURSOR ===== -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursor-follower"></div>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>Raj Lathidadiya<span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <a href="#contact" class="nav-cta">Hire Me</a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="hero-orb orb-1"></div>
+            <div class="hero-orb orb-2"></div>
+            <div class="hero-orb orb-3"></div>
+            <canvas id="hero-canvas"></canvas>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                Available for Work
+            </div>
+            <h1 class="hero-title">
+                Hi, I'm <span class="gradient-text" id="typed-name">Raj Lathidadiya</span>
+            </h1>
+            <div class="hero-subtitle">
+                I'm a <span class="typed-wrapper"><span id="typed"></span><span class="cursor-blink">|</span></span>
+            </div>
+            <p class="hero-desc">
+                I craft beautiful, high-performance digital experiences that leave a lasting impression. Let's build
+                something amazing together.
+            </p>
+            <div class="hero-actions">
+                <a href="#projects" class="btn btn-primary">
+                    <i class="fas fa-rocket"></i> View My Work
+                </a>
+                <a href="#contact" class="btn btn-secondary">
+                    <i class="fas fa-envelope"></i> Get In Touch
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-num" data-target="20">0</span>+
+                    <span class="stat-label">Projects Done</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-num" data-target="15">0</span>+
+                    <span class="stat-label">Happy Clients</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-num" data-target="3">0</span>+
+                    <span class="stat-label">Years Exp.</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="avatar-ring"></div>
+            <div class="avatar-container">
+                <img src="my-photo.jpeg" alt="Raj Lathidadiya"
+                    style="width:100%;height:100%;object-fit:cover;border-radius:50%;" />
+            </div>
+            <div class="floating-card card-1">
+                <i class="fas fa-code text-purple"></i>
+                <span>Clean Code</span>
+            </div>
+            <div class="floating-card card-2">
+                <i class="fas fa-palette text-cyan"></i>
+                <span>UI Design</span>
+            </div>
+            <div class="floating-card card-3">
+                <i class="fas fa-bolt text-yellow"></i>
+                <span>Fast & Optimized</span>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-wheel"></div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get To Know Me</span>
+                <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-image-wrapper reveal-left">
+                    <div class="about-image-bg"></div>
+                    <div class="about-image-card">
+                        <div class="about-avatar">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <div class="about-card-info">
+                            <div class="info-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Bhavnagar, Gujarat</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-briefcase"></i>
+                                <span>Full Stack Developer</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-graduation-cap"></i>
+                                <span>B.Tech Computer Science</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content reveal-right">
+                    <h3>Turning ideas into <span class="gradient-text">digital reality</span></h3>
+                    <p>I'm a passionate Full Stack Developer with a love for creating stunning web experiences. I
+                        specialize in building modern, responsive, and performant web applications that solve real-world
+                        problems.</p>
+                    <p>When I'm not coding, you'll find me exploring new technologies, contributing to open source, or
+                        sketching UI concepts. I believe great design and clean code go hand in hand.</p>
+                    <div class="about-highlights">
+                        <div class="highlight">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Responsive & Mobile-First Design</span>
+                        </div>
+                        <div class="highlight">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Clean, Maintainable Code</span>
+                        </div>
+                        <div class="highlight">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Performance Optimization</span>
+                        </div>
+                        <div class="highlight">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Continuous Learning</span>
+                        </div>
+                    </div>
+                    <div class="about-actions">
+                        <a href="#contact" class="btn btn-primary"><i class="fas fa-handshake"></i> Let's
+                            Collaborate</a>
+                        <a href="resume.pdf" class="btn btn-outline" download><i class="fas fa-download"></i> Download
+                            CV</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SKILLS SECTION ===== -->
+<section class="skills section" id="skills">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag">What I Know</span>
+            <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+            <div class="title-line"></div>
+        </div>
+        <div class="skills-tabs">
+            <button class="tab-btn active" data-tab="frontend">Frontend</button>
+            <button class="tab-btn" data-tab="backend">Backend</button>
+            <button class="tab-btn" data-tab="tools">Tools</button>
+        </div>
+        <div class="skills-content" id="skills-content">
+            <!-- Frontend -->
+            <div class="tab-panel active" id="tab-frontend">
+                <div class="skills-grid">
+                    <div class="skill-card reveal">
+                        <div class="skill-icon" style="--color: #e34c26"><i class="fab fa-html5"></i></div>
+                        <span class="skill-name">HTML5</span>
+                    </div>
+                    <div class="skill-card reveal">
+                        <div class="skill-icon" style="--color: #264de4"><i class="fab fa-css3-alt"></i></div>
+                        <span class="skill-name">CSS3</span>
+                    </div>
+                    <div class="skill-card reveal">
+                        <div class="skill-icon" style="--color: #f7df1e"><i class="fab fa-js"></i></div>
+                        <span class="skill-name">JavaScript</span>
+                    </div>
+                    <div class="skill-card reveal">
+                        <div class="skill-icon" style="--color: #61dafb"><i class="fab fa-react"></i></div>
+                        <span class="skill-name">React</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Backend -->
+            <div class="tab-panel" id="tab-backend">
+                <div class="skills-grid">
+                    <div class="skill-card reveal">
+                        <div class="skill-icon" style="--color: #68a063"><i class="fab fa-node-js"></i></div>
+                        <span class="skill-name">Node.js</span>
+                    </div>
+                    <div class="skill-card reveal">
+                        <div class="skill-icon" style="--color: #3776ab"><i class="fab fa-python"></i></div>
+                        <span class="skill-name">Python</span>
+                    </div>
+                    <div class="skill-card reveal">
+                        <div class="skill-icon" style="--color: #4db33d"><i class="fas fa-database"></i></div>
+                        <span class="skill-name">MongoDB</span>
+                    </div>
+                    <div class="skill-card reveal">
+                        <div class="skill-icon" style="--color: #336791"><i class="fas fa-server"></i></div>
+                        <span class="skill-name">PostgreSQL</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Tools -->
+            <div class="tab-panel" id="tab-tools">
+                <div class="skills-grid">
+                    <div class="skill-card reveal">
+                        <div class="skill-icon" style="--color: #f05032"><i class="fab fa-git-alt"></i></div>
+                        <span class="skill-name">Git</span>
+                    </div>
+                    <div class="skill-card reveal">
+                        <div class="skill-icon" style="--color: #2496ed"><i class="fab fa-docker"></i></div>
+                        <span class="skill-name">Docker</span>
+                    </div>
+                    <div class="skill-card reveal">
+                        <div class="skill-icon" style="--color: #ff7a00"><i class="fab fa-figma"></i></div>
+                        <span class="skill-name">Figma</span>
+                    </div>
+                    <div class="skill-card reveal">
+                        <div class="skill-icon" style="--color: #24292e"><i class="fab fa-github"></i></div>
+                        <span class="skill-name">GitHub</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <!-- ===== PROJECTS SECTION ===== -->
+    <section class="projects section" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">My Work</span>
+                <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web App</button>
+                <button class="filter-btn" data-filter="ui">UI/UX</button>
+                <button class="filter-btn" data-filter="mobile">Mobile</button>
+            </div>
+            <div class="projects-grid" id="projects-grid">
+                <div class="project-card reveal" data-category="web">
+                    <div class="project-image">
+                        <div class="project-mockup project-mockup-1">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag">React</span><span class="tag">Node.js</span><span
+                                class="tag">MongoDB</span>
+                        </div>
+                        <h3 class="project-title">E-Commerce Platform</h3>
+                        <p class="project-desc">A full-stack e-commerce solution with real-time inventory management,
+                            payment integration, and a sleek admin dashboard.</p>
+                    </div>
+                </div>
+                <div class="project-card reveal" data-category="ui">
+                    <div class="project-image">
+                        <div class="project-mockup project-mockup-2">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag">Figma</span><span class="tag">React</span><span class="tag">D3.js</span>
+                        </div>
+                        <h3 class="project-title">Analytics Dashboard</h3>
+                        <p class="project-desc">A data visualization dashboard with interactive charts, real-time data
+                            updates, and customizable widgets.</p>
+                    </div>
+                </div>
+                <div class="project-card reveal" data-category="mobile">
+                    <div class="project-image">
+                        <div class="project-mockup project-mockup-3">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag">React Native</span><span class="tag">Firebase</span>
+                        </div>
+                        <h3 class="project-title">Fitness Tracker App</h3>
+                        <p class="project-desc">A cross-platform mobile app for tracking workouts, nutrition, and health
+                            metrics with beautiful visualizations.</p>
+                    </div>
+                </div>
+                <div class="project-card reveal" data-category="web">
+                    <div class="project-image">
+                        <div class="project-mockup project-mockup-4">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag">Python</span><span class="tag">TensorFlow</span><span
+                                class="tag">Flask</span>
+                        </div>
+                        <h3 class="project-title">AI Chat Assistant</h3>
+                        <p class="project-desc">An intelligent chatbot powered by machine learning, capable of natural
+                            language understanding and contextual responses.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Let's Talk</span>
+                <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info reveal-left">
+                    <h3>Let's create something <span class="gradient-text">amazing</span> together</h3>
+                    <p>Whether you have a project in mind, a question to ask, or just want to say hello — my inbox is
+                        always open. I'll get back to you as soon as possible!</p>
+                    <div class="contact-cards">
+                        <a href="mailto:your@email.com" class="contact-card">
+                            <div class="contact-card-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="contact-card-info">
+                                <span class="card-label">Email</span>
+                                <span class="card-value">rajlathidadiya01@gmail.com</span>
+                            </div>
+                        </a>
+                        <a href="tel:+1234567890" class="contact-card">
+                            <div class="contact-card-icon"><i class="fas fa-phone"></i></div>
+                            <div class="contact-card-info">
+                                <span class="card-label">Phone</span>
+                                <span class="card-value">+91 92651 21020</span>
+                            </div>
+                        </a>
+                        <div class="contact-card">
+                            <div class="contact-card-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div class="contact-card-info">
+                                <span class="card-label">Location</span>
+                                <span class="card-value">Bhavnagar, Gujarat, India</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link" title="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper reveal-right">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Raj Lathidadiya</label>
+                                <input type="text" id="name" placeholder="John Doe" required />
+                                <i class="fas fa-user form-icon"></i>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <input type="email" id="email" placeholder="rajlathidadiya01@example.com" required />
+                                <i class="fas fa-envelope form-icon"></i>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" placeholder="Project Collaboration" required />
+                            <i class="fas fa-tag form-icon"></i>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" placeholder="Tell me about your project..."
+                                required></textarea>
+                            <i class="fas fa-comment form-icon"></i>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+                            <span class="btn-text"><i class="fas fa-paper-plane"></i> Send Message</span>
+                            <span class="btn-loading hidden"><i class="fas fa-spinner fa-spin"></i> Sending...</span>
+                        </button>
+                        <div class="form-success hidden" id="form-success">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Message sent successfully! I'll get back to you soon.</span>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <a href="#home" class="nav-logo">
+                    <span class="logo-bracket">&lt;</span>Raj Lathidadiya<span class="logo-bracket">/&gt;</span>
+                </a>
+                <p>Building digital experiences with passion and precision.</p>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 YourName. Crafted with <i class="fas fa-heart text-red"></i> and lots of coffee ☕</span>
+                <a href="#home" class="back-to-top" id="back-to-top"><i class="fas fa-arrow-up"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
